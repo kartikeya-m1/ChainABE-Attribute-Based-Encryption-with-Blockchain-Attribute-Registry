@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "E:\\D Drive\\Semester-7\\Blockchian Technology\\Class Assignment\\contracts\\AttributeKeyRegistry.sol": {
+      "lastModificationDate": 1240428288000,
+      "contentHash": "d811b766a46e81554946338e3ebc98c0",
+      "sourceName": "contracts/AttributeKeyRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "AttributeKeyRegistry"
+      ]
+    }
+  }
+}
